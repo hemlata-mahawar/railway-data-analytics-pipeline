@@ -13,7 +13,7 @@ This project analyzes train stoppage patterns and station load using **PySpark o
 ---
 
 ## 📂 Dataset
-- Input: `Train_details_22122017.csv`
+- Input: `sample.csv`
 - Contains:
   - Train No
   - Station Name
